@@ -1,0 +1,8 @@
+metric_name,region,actual,target,prior_period,direction
+Invoice SLO Compliance %,APAC,82,90,85,higher_is_better
+Invoice SLO Compliance %,EMEA,94,90,91,higher_is_better
+Invoice SLO Compliance %,AMER,88,90,87,higher_is_better
+Avg Days to Approve,APAC,9.2,7,8.8,lower_is_better
+Avg Days to Approve,EMEA,6.1,7,6.5,lower_is_better
+Invoice Dispute Rate %,APAC,4.2,3,3.8,lower_is_better
+Invoice Dispute Rate %,EMEA,2.1,3,2.4,lower_is_better
